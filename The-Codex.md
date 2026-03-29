@@ -56,3 +56,25 @@ Think of AI Rules as the AI's general instructions, and the Codex as the AI's re
 - **Be specific.** "Benny is a stag beetle with a dark shell and curved mandibles" is better than "Benny is a bug."
 - **Update as you write.** When you introduce a new fact in your story, add it to the Codex so the AI and consistency checker know about it.
 - **Use it for style too.** "Dialogue uses em dashes for interruptions, not ellipses" helps the AI match your writing style.
+
+## Let the AI Help You Write Your Codex
+
+Here's a trick: the AI is the one reading your Codex rules, so it's the best person to help you write them. You know what you mean — the AI can help you say it in a way that's clear and unambiguous to a machine.
+
+Try this in the AI Chat:
+
+> "I want to add a codex rule that Sonny always sees the bright side of things, even when the situation is terrible. Can you help me phrase that clearly?"
+
+The AI might suggest something like:
+
+> *"Sonny's defining trait is compulsive optimism. He reframes every negative situation as positive, not out of denial but out of genuine inability to see the downside. This is not sarcasm — he truly believes what he's saying. Other characters find this infuriating, endearing, or both."*
+
+That's much more useful to the AI (and to you) than just writing "Sonny is optimistic."
+
+Other things to ask the AI to help codex-ify:
+
+- **"I have a vague idea about how magic works in my world. Can you help me turn it into clear rules?"**
+- **"Here's a paragraph describing my character. Can you break it into specific codex facts?"**
+- **"I keep writing my villain inconsistently. What codex rules would help keep them consistent?"**
+
+The AI can't invent your world for you — but it can help you articulate what's already in your head in a way that keeps everything consistent.
