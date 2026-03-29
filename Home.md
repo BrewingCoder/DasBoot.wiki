@@ -7,6 +7,7 @@ DasBook is a writing app built for authors who want AI assistance without giving
 - **[Your First Universe](Your-First-Universe)** — Create your first project and start writing
 - **[The Binder](The-Binder)** — How your book is organized: books, chapters, scenes, and more
 - **[Writing with AI](Writing-with-AI)** — How the AI works, what it can and can't do
+- **[AI Provider Differences](AI-Provider-Differences)** — Claude vs OpenAI vs Ollama — what to expect from each
 - **[The Codex](The-Codex)** — Your universe's rules, facts, and world-building
 - **[Publishing](Publishing)** — Export your book as PDF or EPUB
 - **[Backup & Restore](Backup-and-Restore)** — Keep your work safe
