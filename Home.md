@@ -1,1 +1,18 @@
-Welcome to the DasBoot wiki!
+# Welcome to DasBook
+
+DasBook is a writing app built for authors who want AI assistance without giving up creative control. The AI helps you research, organize, and refine your writing — but the ideas are always yours.
+
+## Getting Started
+
+- **[Your First Universe](Your-First-Universe)** — Create your first project and start writing
+- **[The Binder](The-Binder)** — How your book is organized: books, chapters, scenes, and more
+- **[Writing with AI](Writing-with-AI)** — How the AI works, what it can and can't do
+- **[The Codex](The-Codex)** — Your universe's rules, facts, and world-building
+- **[Publishing](Publishing)** — Export your book as PDF or EPUB
+- **[Backup & Restore](Backup-and-Restore)** — Keep your work safe
+
+## Getting Help
+
+- **Found a bug?** [Report it here](https://github.com/BrewingCoder/DasBoot/issues/new?labels=bug)
+- **Have an idea?** [Suggest a feature](https://github.com/BrewingCoder/DasBoot/issues/new?labels=enhancement)
+- **Need help?** [Ask a question](https://github.com/BrewingCoder/DasBoot/issues/new?labels=question)
