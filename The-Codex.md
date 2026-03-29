@@ -51,6 +51,18 @@ These are different things:
 
 Think of AI Rules as the AI's general instructions, and the Codex as the AI's reference library.
 
+## Build Your Codex by Talking
+
+You don't have to type codex entries by hand. Open the AI Chat (or click **Dictate** to use your voice) and just tell it:
+
+> "Add a codex entry: Sonny is a mockingbird from the Florida Panhandle. He flew to Boston for the Fourth of July fireworks and never left."
+
+> "Add a codex entry under Characters: Benny is a stag beetle. He has a thick dark shell, curved mandibles, and speaks very little."
+
+> "Create a codex category called World Rules, and add an entry that glass windows are called sorcery walls by the animals."
+
+The AI creates the codex entries directly — organized under the right parent, with proper titles. You can build out your entire world bible by talking through it while your ideas are fresh.
+
 ## Tips
 
 - **Be specific.** "Benny is a stag beetle with a dark shell and curved mandibles" is better than "Benny is a bug."

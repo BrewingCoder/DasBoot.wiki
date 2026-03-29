@@ -28,6 +28,20 @@ Every universe can contain:
 
 Use the dropdown at the top of the Binder panel to switch between universes. Each universe keeps its own separate content, AI rules, and codex.
 
+## Talk Instead of Click
+
+You don't have to use the buttons and menus to set up your universe. Open the **AI Chat** and just tell it what you need — using your voice if you like (click **Dictate** first):
+
+> "Create a book called Sunflower Fields Forever. Add chapters called The Lobster, The Setup, and The Netting."
+
+> "Create a character called Sonny the Mockingbird."
+
+> "Add a research document called Migratory Habits of Sparrows."
+
+The AI will create everything in your binder for you. You can build out an entire universe structure by talking through it — no clicking through menus, no remembering which button does what. Just describe what you want and the AI handles the rest.
+
+This is especially helpful when you're brainstorming. Talk through your ideas, let the AI create the structure, then fill in the details later.
+
 ## Tips
 
 - Start with **one universe per story world**. If you're writing a series, all the books in that series can live in the same universe.

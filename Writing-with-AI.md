@@ -78,3 +78,19 @@ Each universe can have its own AI rules that customize how the AI behaves for th
 - "The tone is humorous but with emotional depth"
 
 The AI reads these rules before every interaction with your universe.
+
+## Voice-First Writing
+
+DasBook is designed so you can do almost everything by talking. Click **Dictate** to start speaking, then use the AI Chat to give instructions:
+
+> "Create a book called The Garden Chronicles with five chapters."
+
+> "Add a character named Sal the Rat. He's scrappy, street-smart, and speaks in short clipped sentences."
+
+> "Add a codex rule that all birds in this story can understand each other regardless of species, but they can't understand mammals."
+
+> "What did I establish about Tully's personality in chapter three?"
+
+You can brainstorm, build structure, create codex rules, ask questions about your own story, and manage your entire project without touching a keyboard. The AI does the clicking for you.
+
+This is especially powerful for authors who think better out loud, have difficulty typing, or just want to get ideas down fast before they disappear.

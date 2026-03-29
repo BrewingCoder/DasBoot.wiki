@@ -55,3 +55,17 @@ The Binder panel has three tabs:
 - **Binder** — your manuscript and content (described above)
 - **Codex** — your universe's rules and world facts ([learn more](The-Codex))
 - **Boards** — visual corkboard layouts for planning
+
+## Skip the UI — Just Talk
+
+You don't have to click through the Binder to build your book structure. Open the AI Chat (or click **Dictate** to use your voice) and just say what you need:
+
+> "Create a chapter called The Escape under my book."
+
+> "Add three scenes to The Escape: The Plan, The Climb, and The Jump."
+
+> "Create a timeline called Story Timeline."
+
+> "Add a research document about Boston harbor in the 1990s."
+
+The AI creates the nodes in your Binder automatically. You can reorganize them later with drag-and-drop, but the fastest way to get a structure in place is to just describe it.
