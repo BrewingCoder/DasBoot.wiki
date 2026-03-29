@@ -51,9 +51,9 @@ These are different things:
 
 Think of AI Rules as the AI's general instructions, and the Codex as the AI's reference library.
 
-## Build Your Codex by Talking
+## Build Your Codex from AI Chat
 
-You don't have to type codex entries by hand. Open the AI Chat (or click **Dictate** to use your voice) and just tell it:
+You don't have to type codex entries by hand. Open the **AI Chat** (the floating button in the bottom-right) and describe your world:
 
 > "Add a codex entry: Sonny is a mockingbird from the Florida Panhandle. He flew to Boston for the Fourth of July fireworks and never left."
 
@@ -61,7 +61,7 @@ You don't have to type codex entries by hand. Open the AI Chat (or click **Dicta
 
 > "Create a codex category called World Rules, and add an entry that glass windows are called sorcery walls by the animals."
 
-The AI creates the codex entries directly — organized under the right parent, with proper titles. You can build out your entire world bible by talking through it while your ideas are fresh.
+The AI creates the codex entries directly — organized under the right parent, with proper titles. You can build out your entire world bible just by describing it in chat while your ideas are fresh.
 
 ## Tips
 

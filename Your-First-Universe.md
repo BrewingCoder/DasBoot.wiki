@@ -28,9 +28,9 @@ Every universe can contain:
 
 Use the dropdown at the top of the Binder panel to switch between universes. Each universe keeps its own separate content, AI rules, and codex.
 
-## Talk Instead of Click
+## Use AI Chat Instead of Clicking
 
-You don't have to use the buttons and menus to set up your universe. Open the **AI Chat** and just tell it what you need — using your voice if you like (click **Dictate** first):
+You don't have to use the buttons and menus to set up your universe. Open the **AI Chat** (the floating button in the bottom-right corner) and just type what you need:
 
 > "Create a book called Sunflower Fields Forever. Add chapters called The Lobster, The Setup, and The Netting."
 
@@ -38,9 +38,11 @@ You don't have to use the buttons and menus to set up your universe. Open the **
 
 > "Add a research document called Migratory Habits of Sparrows."
 
-The AI will create everything in your binder for you. You can build out an entire universe structure by talking through it — no clicking through menus, no remembering which button does what. Just describe what you want and the AI handles the rest.
+The AI will create everything in your binder for you. You can build out an entire universe structure just by describing it in chat — no clicking through menus, no remembering which button does what.
 
-This is especially helpful when you're brainstorming. Talk through your ideas, let the AI create the structure, then fill in the details later.
+This is especially helpful when you're brainstorming. Describe your ideas in chat, let the AI create the structure, then fill in the details later.
+
+**Note:** Dictate (in the editor footer) is for typing with your voice into a document. The AI Chat is where you go to create and manage things hands-free.
 
 ## Tips
 

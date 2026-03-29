@@ -79,9 +79,9 @@ Each universe can have its own AI rules that customize how the AI behaves for th
 
 The AI reads these rules before every interaction with your universe.
 
-## Voice-First Writing
+## AI Chat: Your Hands-Free Control Center
 
-DasBook is designed so you can do almost everything by talking. Click **Dictate** to start speaking, then use the AI Chat to give instructions:
+The AI Chat isn't just for asking questions — it's a full control center for your universe. Instead of navigating menus and clicking buttons, just describe what you want:
 
 > "Create a book called The Garden Chronicles with five chapters."
 
@@ -91,6 +91,6 @@ DasBook is designed so you can do almost everything by talking. Click **Dictate*
 
 > "What did I establish about Tully's personality in chapter three?"
 
-You can brainstorm, build structure, create codex rules, ask questions about your own story, and manage your entire project without touching a keyboard. The AI does the clicking for you.
+You can brainstorm, build structure, create codex rules, ask questions about your own story, and manage your entire project from the chat panel. The AI does the clicking for you.
 
-This is especially powerful for authors who think better out loud, have difficulty typing, or just want to get ideas down fast before they disappear.
+**Dictate vs. Chat:** Dictate (in the editor footer) is for typing with your voice — it inserts spoken words into the document at your cursor, like speech-to-text. AI Chat is where you give the AI instructions to create, modify, and search your universe.
