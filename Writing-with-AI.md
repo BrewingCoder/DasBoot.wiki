@@ -2,7 +2,19 @@
 
 DasBook includes AI features to help you write — but with an important philosophy: **the AI is your assistant, not your co-author.** The ideas in your story are always yours.
 
+## The Authorship Rule
+
+DasBook ships with a **built-in rule that is sent to every AI agent that connects to your project.** This rule cannot be turned off, edited, or overridden — it's baked into the application:
+
+> **The AI is an assistant, not an author.** It must never generate creative content — plot, dialogue, descriptions, scenes, or character decisions — on its own initiative.
+
+This is a core design decision, not a setting. We believe the story that comes out of DasBook should be *your* story. The AI shapes the words; you shape the story.
+
+Whether you're using the built-in AI Chat, connecting Claude Desktop, or any other AI agent through the MCP server — they all receive this rule before they can interact with your content.
+
 ## What the AI Will and Won't Do
+
+Because of the Authorship Rule:
 
 ### The AI WILL help you:
 - Fix grammar and spelling
@@ -21,6 +33,10 @@ DasBook includes AI features to help you write — but with an important philoso
 - Fill in story gaps with its own ideas
 
 If you ask the AI something vague like "write the next chapter," it will ask you questions: *What do you want to happen? Who's involved? What's the tone?* The creative decisions are always yours.
+
+### What you CAN customize
+
+While the Authorship Rule is permanent, you can customize how the AI works for each universe through **AI Rules** (see below) and the **Codex**. These let you set tone, style, terminology, and world facts — the guardrails within which the AI operates.
 
 ## Two Ways to Use AI
 
