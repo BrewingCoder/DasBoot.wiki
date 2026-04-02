@@ -13,6 +13,7 @@ This is your manuscript structure:
 - **Book** — your novel or story collection
   - **Chapter** — a section of your book (lives inside a book)
     - **Scene** — a single scene or beat (lives inside a chapter)
+  - **Section Break** — a part/act title page (lives inside a book, e.g., "Act II — The Return")
 
 You build your manuscript by creating a Book, adding Chapters inside it, and writing Scenes inside each Chapter. When you publish, DasBook compiles them in order.
 
