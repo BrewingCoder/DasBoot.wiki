@@ -2,12 +2,6 @@
 
 DasBook is a writing app built for authors who want AI assistance without giving up creative control. The AI helps you research, organize, and refine your writing — but the ideas are always yours.
 
-## Video Introduction
-
-[![DasBook Introduction](https://img.youtube.com/vi/E1u6NQR7PQc/maxresdefault.jpg)](https://youtu.be/E1u6NQR7PQc)
-
-**[Watch: DasBook — 5-Minute Introduction](https://youtu.be/E1u6NQR7PQc)** — covers the welcome screen, voice-to-text, the binder, creating a universe, and AI-assisted research.
-
 ## Getting Started
 
 - **[Your First Universe](Your-First-Universe)** — Create your first project and start writing
@@ -17,6 +11,12 @@ DasBook is a writing app built for authors who want AI assistance without giving
 - **[The Codex](The-Codex)** — Your universe's rules, facts, and world-building
 - **[Publishing](Publishing)** — Export your book as PDF, EPUB, or DOCX
 - **[Backup & Restore](Backup-and-Restore)** — Keep your work safe
+
+## Video Tutorials
+
+| # | Topic | Link |
+|---|-------|------|
+| 1 | **Introduction to DasBook** — welcome screen, voice-to-text, the binder, creating a universe, AI-assisted research | [Watch](https://youtu.be/E1u6NQR7PQc) |
 
 ## Getting Help
 
