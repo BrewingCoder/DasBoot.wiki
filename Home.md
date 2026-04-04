@@ -19,6 +19,10 @@ DasBook is a writing app built for authors who want AI assistance without giving
 | 1 | **Introduction to DasBook** — welcome screen, voice-to-text, the binder, creating a universe, AI-assisted research | [Watch](https://youtu.be/E1u6NQR7PQc) |
 | 2 | **Settings & AI Providers** — general settings, Claude vs Ollama vs Custom API, Voyage AI, push-to-talk setup | [Watch](https://youtu.be/9GqGSFXITMo) |
 
+## Changelog
+
+- **[Changelog](Changelog)** — Version history and release notes
+
 ## Getting Help
 
 - **Found a bug?** [Report it here](https://github.com/BrewingCoder/DasBoot/issues/new?labels=bug)
