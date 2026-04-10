@@ -60,14 +60,50 @@ All four variants (regular, bold, italic, bold italic) are included. Markdown em
 - Front matter pages (title, copyright, dedication, etc.) never show page numbers or headers
 
 ### Author & Copyright
-- **Author Name** — appears on the title page and optionally in running headers
-- **Copyright Notice** — appears on the copyright page with © symbol added automatically
+- **Author Name** — appears on the title page, copyright page, and optionally in running headers
+- **Additional Copyright Text** — the copyright page always auto-generates "Copyright (c) {year} {author}. All rights reserved." from your author name and the publish date. Use this field for additional lines like the fiction disclaimer and reproduction notice
 
-### Cover Image
-Upload a JPG or PNG cover image. It appears as the first page of both PDF and EPUB output. In PDF, it fills the entire page.
+### Cover Art (Image Nodes)
+
+Cover images are now managed as **Image nodes** in the binder, not uploaded in the Publishing settings:
+
+1. Create an **Image** node under your book in the binder (or drag-and-drop an image file onto the book)
+2. Select the image node to see the preview in the editor area
+3. Set the **Role** dropdown to **Cover**
+4. When publishing, DasBook automatically uses this image as the book's cover
+
+Each book can have its own cover. If a book has no cover image node, the universe-level cover (if any) is used as a fallback.
+
+Cover images are stored full-resolution in the database. During EPUB generation, they're automatically resized to max 1600x2400 and converted to JPEG for KDP compatibility.
+
+### Inline Images
+
+Image nodes can also be placed **between chapters or scenes** in the binder to include illustrations, maps, or artwork in your published output:
+
+1. Create an Image node (or drag-drop an image file) as a sibling of your chapters/scenes
+2. Leave the **Role** as **Inline** (the default)
+3. Optionally add a **Caption** (shown below the image in both PDF and EPUB)
+4. Position it in the binder where you want it to appear — the sort order determines its location in the publication
+
+In **PDF**, inline images are scaled to fit the content width, preserving aspect ratio. If the image won't fit on the current page, a page break is inserted first. Captions appear centered in italic below the image.
+
+In **EPUB**, inline images are wrapped in `<figure>` tags with `<figcaption>` for the caption. They respond to the reader's screen size.
+
+Images with Role set to "Cover" are excluded from the page flow — they're only used as the book's cover.
+
+### Metadata (KDP / OPF)
+
+The **Metadata** tab contains fields that are embedded in the EPUB's OPF package document. KDP and other ebook distributors use these:
+
+- **Description / Blurb** — book description for the store listing (`dc:description`)
+- **Publisher** — publisher name (`dc:publisher`)
+- **Series Name** — series title (EPUB3 `belongs-to-collection`)
+- **Book # in Series** — position in the series (`group-position`)
+- **Genre / Subject Tags** — comma-separated keywords (`dc:subject`)
+- **Language** — language code, defaults to "en"
 
 ### Front Matter
-Optional pages that appear before your chapters (leave blank to skip):
+Optional pages that appear before your chapters. Each field opens a **rich text editor** with Source mode for pasting HTML. Leave blank to skip:
 
 - **Half-Title Page** — just the book title, centered
 - **Praise / Endorsements** — review quotes
@@ -77,7 +113,7 @@ Optional pages that appear before your chapters (leave blank to skip):
 - **Preface** — author's introduction
 
 ### Back Matter
-Optional pages after your chapters:
+Optional pages after your chapters. Each field opens a rich text editor with Source mode for pasting HTML:
 
 - **Author's Note**
 - **Acknowledgments**
@@ -115,6 +151,8 @@ Publications are saved with version numbers. You can see all past versions in th
 
 ## What Gets Published
 
-DasBook compiles all **Books > Chapters > Scenes** (and **Section Breaks**) that have "Include in Compile" enabled. Scenes directly under a book (no chapter parent) are promoted to chapter-level in the output.
+DasBook compiles all **Books > Chapters > Scenes**, **Section Breaks**, and **inline Image nodes** that have "Include in Compile" enabled. Scenes directly under a book (no chapter parent) are promoted to chapter-level in the output.
 
-Characters, research, timelines, documents, and codex entries are NOT included — they're your working materials.
+Image nodes with Role "Cover" are used as the book's cover image but are **not** included in the page flow. Image nodes with Role "Inline" (the default) are rendered at their binder position in both PDF and EPUB.
+
+Characters, research, timelines, documents, folders, and codex entries are NOT included — they're your working materials.
